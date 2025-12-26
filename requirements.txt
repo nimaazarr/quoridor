@@ -1,0 +1,14 @@
+# Quoridor AI Project - Python Requirements
+# No external dependencies required - uses Python standard library only
+
+# Python 3.8+ required for:
+# - dataclasses (built-in since 3.7)
+# - typing features (built-in)
+# - enum (built-in)
+# - collections.deque (built-in)
+
+# Optional development dependencies:
+# pytest>=7.0.0  # For running tests
+# black>=22.0.0  # For code formatting
+# mypy>=0.950    # For type checking
+
